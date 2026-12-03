@@ -1,0 +1,33 @@
+{
+  "name": "sva-voice-shield",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Real-time PII/secret redaction and cryptographic call compliance receipts (SVA-ER/1 + OPEG/1) for Twilio ConversationRelay voice AI agents.",
+  "license": "Apache-2.0",
+  "main": "./src/voice-shield.js",
+  "scripts": {
+    "start": "node ./server/index.mjs",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "@eyeoverthink/sva-gate": "^1.0.0",
+    "ws": "^8.18.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eyeoverthink/sva-voice-shield.git"
+  },
+  "homepage": "https://eyeoverthink.github.io/sva-voice-shield/",
+  "keywords": [
+    "twilio",
+    "conversation-relay",
+    "voice-ai",
+    "pii-redaction",
+    "sva-er-1",
+    "opeg-1",
+    "compliance-receipts"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
